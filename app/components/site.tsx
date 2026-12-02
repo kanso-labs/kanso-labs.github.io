@@ -11,9 +11,9 @@ import { DOCS } from '../projects'
 import { PRIVACY } from './analytics'
 import { GitHubMark, Logo } from './marks'
 
-export const BRAND = 'https://brand.kansolabs.org'
-// Kanso, the design system.
+// Kanso, the design system, and the Kanso Labs brand, a section of its site.
 export const DESIGN = 'https://design.kansolabs.org'
+export const BRAND = `${DESIGN}/brand`
 export const GITHUB = 'https://github.com/kanso-labs'
 // The social card, from kanso-labs/brand. A route with metadata of its own
 // replaces the home page's, so each one lists it.

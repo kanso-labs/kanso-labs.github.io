@@ -144,7 +144,7 @@ secret. The property is shared with docs.kansolabs.org.
 
 **`public/analytics.js` is the one copy, which every Kanso Labs site that loads
 gtag.js itself loads from `https://kansolabs.org/analytics.js`**: this one,
-brand.kansolabs.org, docs.kansolabs.org, the Home Assistant applications site
+design.kansolabs.org, docs.kansolabs.org, the Home Assistant applications site
 and both Storybooks. A change here reaches all of them when this site deploys,
 so keep its name stable and keep it working for every site: a site where it
 fails to load has no analytics and no banner. Pages serves it with a ten-minute
