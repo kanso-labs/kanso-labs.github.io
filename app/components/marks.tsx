@@ -1,8 +1,8 @@
 import horizontal from '../assets/kanso-labs-horizontal.svg?raw'
 
-// The Kanso Labs logo, copied unmodified from kanso-labs/brand's logo/svg/ and
-// drawn inline in currentColor, so it takes the text colour around it in
-// either scheme.
+// The Kanso Labs logo, copied unmodified from the brand files in
+// kanso-labs/design, public/brand/logo/svg/, and drawn inline in currentColor,
+// so it takes the text colour around it in either scheme.
 const logos = { horizontal }
 
 function inline(svg: string) {
