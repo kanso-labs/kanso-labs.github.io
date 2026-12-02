@@ -15,8 +15,8 @@ import { GitHubMark, Logo } from './marks'
 export const DESIGN = 'https://design.kansolabs.org'
 export const BRAND = `${DESIGN}/brand`
 export const GITHUB = 'https://github.com/kanso-labs'
-// The social card, from kanso-labs/brand. A route with metadata of its own
-// replaces the home page's, so each one lists it.
+// The social card, from the brand files in kanso-labs/design. A route with
+// metadata of its own replaces the home page's, so each one lists it.
 export const CARD = [
   {
     content: 'https://kansolabs.org/og-card-1200x630.png',

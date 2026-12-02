@@ -31,7 +31,7 @@ organization's own palette.
 | `app/styles/theme.css`         | The palette and type, as kanso-ui `--kui-*` tokens                                   |
 | `app/styles/layout.css`        | The pages' own layout: region rhythm, the columns that stack on a phone, the prose   |
 | `app/root.tsx`                 | The document, its metadata, and the state shown when a page fails                    |
-| `app/assets/`                  | The logo's SVG masters, from kanso-labs/brand, inlined by `app/components/marks.tsx` |
+| `app/assets/`                  | The logo's SVG masters, from the brand files in kanso-labs/design, inlined by `Logo` |
 | `public/`                      | The favicons, the manifest, the social card and `analytics.js`, copied as they are   |
 
 The design is the Claude Design canvas "Kanso Labs Home Page", direction A, Ink.
@@ -120,15 +120,16 @@ the hero's headline and lede step down one type role each, through the same
 tokens kanso-ui's own roles read. kanso-ui's styles sit in cascade layers, so
 these unlayered rules win without raising their specificity.
 
-**The logo is kanso-labs/brand's, drawn inline in `currentColor`.**
-`app/assets/` holds the horizontal lockup, the leaf beside KANSO with LABS under
-it, copied unmodified from the brand's `logo/svg/`, and `Logo` in
-`app/components/marks.tsx` inlines it, so it takes the text colour in either
-scheme. The header and the footer both show it, 40 px tall, so KANSO keeps the
-size it had when the logo was one line. The favicons, the Apple touch icon, the
-manifest and its icons, and the social card in `public/` are the brand's files
-too, from `icons/` and `social/`. When the brand changes, copy its new files
-over these rather than drawing or editing them here.
+**The logo comes from the brand files in kanso-labs/design, drawn inline in
+`currentColor`.** `app/assets/` holds the horizontal lockup, the leaf beside
+KANSO with LABS under it, copied unmodified from the brand's `logo/svg/`, which
+kanso-labs/design builds from its `brand/` folder into `public/brand/`, and
+`Logo` in `app/components/marks.tsx` inlines it, so it takes the text colour in
+either scheme. The header and the footer both show it, 40 px tall, so KANSO
+keeps the size it had when the logo was one line. The favicons, the Apple touch
+icon, the manifest and its icons, and the social card in `public/` are the
+brand's files too, from `icons/` and `social/`. When the brand changes, copy its
+new files over these rather than drawing or editing them here.
 
 **The names follow the brand's.** Kanso Labs is the company, and this site is
 its own, so every title ends "· Kanso Labs" and the logo signs it. Kanso is the
