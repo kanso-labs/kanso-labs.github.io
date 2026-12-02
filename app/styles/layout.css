@@ -40,8 +40,10 @@ body {
   inline-size: auto;
 }
 
+/* The logo's two lines keep KANSO the size it was on one: 40 px tall in the
+ * header and the footer, 34 on a phone. */
 .site-footer .logo {
-  block-size: 28px;
+  block-size: 40px;
 }
 
 /* Header ------------------------------------------------------------------ */
@@ -64,7 +66,7 @@ body {
 }
 
 .site-header__home .logo {
-  block-size: 28px;
+  block-size: 40px;
 }
 
 /* A phone has no room for the section links beside the mark, and the page is
@@ -75,7 +77,7 @@ body {
   }
 
   .site-header__home .logo {
-    block-size: 24px;
+    block-size: 34px;
   }
 }
 
