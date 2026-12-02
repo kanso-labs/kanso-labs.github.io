@@ -60,6 +60,17 @@ export const groups: Group[] = [
     projects: [
       {
         description:
+          'The design language and design system: principles, foundations, tokens, components and patterns. Kanso UI draws it in React and React Native.',
+        links: [
+          { href: 'https://design.kansolabs.org/', label: 'Site' },
+          github('design'),
+        ],
+        name: 'Kanso',
+        repository: 'design',
+        tags: ['Design system', 'Tokens', 'Guidelines'],
+      },
+      {
+        description:
           'A React component library on React Aria Components, styled with StyleX. Every token carries a default, light and dark, so a component renders correctly the moment it is imported.',
         links: [
           docs('/kanso-ui/web/introduction'),
@@ -101,7 +112,7 @@ export const groups: Group[] = [
       },
     ],
     summary:
-      'One set of design tokens, drawn on the web and on iOS and Android.',
+      'Kanso, and the libraries that draw its tokens on the web and on iOS and Android.',
     title: 'Design system',
   },
   {

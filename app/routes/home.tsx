@@ -11,7 +11,7 @@ import {
 import { Fragment } from 'react'
 
 import { Outbound } from '../components/marks'
-import { GITHUB, MEASURE } from '../components/site'
+import { DESIGN, GITHUB, MEASURE } from '../components/site'
 import { groups, principles, roadmaps } from '../projects'
 
 function Hero() {
@@ -28,10 +28,13 @@ function Hero() {
             Not what can be added, but what can be taken away.
           </Text>
           <Text block className="hero__lede" tone="muted" variant="titleLarge">
-            Design tokens, and the component libraries built on them for React
-            and React Native. Home Assistant applications and integrations.
-            Daily, small everyday tools under one calm shell. And the shared CI
-            that releases all of it.
+            <Link href={DESIGN} tone="inherit" underline="always">
+              Kanso
+            </Link>
+            , the design system, and the component libraries that draw it in
+            React and React Native. Home Assistant applications and
+            integrations. Daily, small everyday tools under one calm shell. And
+            the shared CI that releases all of it.
           </Text>
           <Stack direction="row" gap="md" wrap>
             <Button href="#projects" variant="filled">
@@ -172,11 +175,15 @@ function Principles() {
                 How the work is done
               </Text>
               <Text block className="measure" tone="muted" variant="bodyLarge">
-                Kanso is the Japanese principle of simplicity through
-                elimination. Here it is the working standard rather than a name:
-                one canonical copy of anything shared, no dependency left on a
-                range, and a reason written down beside every decision that
-                looked obvious at the time.
+                <i>Kanso</i> is the Japanese principle of simplicity through
+                elimination. Here it is the working standard: one canonical copy
+                of anything shared, no dependency left on a range, and a reason
+                written down beside every decision that looked obvious at the
+                time. It also names{' '}
+                <Link href={DESIGN} tone="inherit" underline="always">
+                  Kanso, the design system
+                </Link>
+                , which every project here is built on.
               </Text>
             </Stack>
           </div>

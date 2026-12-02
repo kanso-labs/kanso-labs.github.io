@@ -1,10 +1,9 @@
-import horizontal from '../assets/kanso-horizontal.svg?raw'
-import leaf from '../assets/kanso-mark.svg?raw'
+import horizontal from '../assets/kanso-labs-horizontal.svg?raw'
 
 // The Kanso Labs logo, copied unmodified from kanso-labs/brand's logo/svg/ and
 // drawn inline in currentColor, so it takes the text colour around it in
 // either scheme.
-const logos = { horizontal, leaf }
+const logos = { horizontal }
 
 function inline(svg: string) {
   return svg

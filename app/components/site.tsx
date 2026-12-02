@@ -12,6 +12,8 @@ import { PRIVACY } from './analytics'
 import { GitHubMark, Logo } from './marks'
 
 export const BRAND = 'https://brand.kansolabs.org'
+// Kanso, the design system.
+export const DESIGN = 'https://design.kansolabs.org'
 export const GITHUB = 'https://github.com/kanso-labs'
 // The social card, from kanso-labs/brand. A route with metadata of its own
 // replaces the home page's, so each one lists it.
@@ -94,20 +96,19 @@ export function SiteFooter() {
       <Container maxInlineSize={MEASURE}>
         <Stack gap="xxl">
           <div className="site-footer__row">
-            <Stack align="center" direction="row" gap="lg">
-              <Logo form="leaf" />
-              <Stack gap="xxs">
-                <Text variant="titleMedium">Kanso Labs</Text>
-                <Text tone="muted" variant="bodyMedium">
-                  <Link
-                    href="mailto:contact@kansolabs.org"
-                    tone="inherit"
-                    underline="hover"
-                  >
-                    contact@kansolabs.org
-                  </Link>
-                </Text>
-              </Stack>
+            <Stack gap="md">
+              <span aria-label="Kanso Labs" role="img">
+                <Logo form="horizontal" />
+              </span>
+              <Text tone="muted" variant="bodyMedium">
+                <Link
+                  href="mailto:contact@kansolabs.org"
+                  tone="inherit"
+                  underline="hover"
+                >
+                  contact@kansolabs.org
+                </Link>
+              </Text>
             </Stack>
             <Stack
               aria-label="Footer"
@@ -124,6 +125,11 @@ export function SiteFooter() {
               <Text variant="labelLarge">
                 <Link href={DOCS} tone="inherit" underline="hover">
                   Docs
+                </Link>
+              </Text>
+              <Text variant="labelLarge">
+                <Link href={DESIGN} tone="inherit" underline="hover">
+                  Kanso
                 </Link>
               </Text>
               <Text variant="labelLarge">
